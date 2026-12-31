@@ -21,7 +21,7 @@ jobs:
           - os: macos-latest
             target: bun-darwin-x64
             artifact: inbox-zero-darwin-x64
-          - os: ubuntu-latest
+          - os: instabox-medium
             target: bun-linux-x64
             artifact: inbox-zero-linux-x64
 
@@ -54,7 +54,7 @@ jobs:
           path: packages/cli/dist/${{ matrix.artifact }}.tar.gz
 
   publish-npm:
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
 
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
@@ -98,7 +98,7 @@ jobs:
 
   release:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
 
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4

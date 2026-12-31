@@ -35,7 +35,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
 
     env:
       NODE_OPTIONS: "--max_old_space_size=16384"
